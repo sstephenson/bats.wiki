@@ -41,5 +41,6 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[runC](https://github.com/opencontainers/runc)** - https://github.com/opencontainers/runc/tree/master/tests/integration
 * **[Shy](https://github.com/aaronroyer/shy)** - https://github.com/aaronroyer/shy/tree/master/test
 * **[spacecat](https://github.com/telemachus/spacecat)** - https://github.com/telemachus/spacecat/tree/master/test
+* **[spring-cloud-pipelines](https://github.com/spring-cloud/spring-cloud-pipelines/)** - https://github.com/spring-cloud/spring-cloud-pipelines/tree/master/common/src/test/bats
 * **[vagrant-cachier](https://github.com/fgrehm/vagrant-cachier)** - https://github.com/fgrehm/vagrant-cachier/blob/master/spec/acceptance/sanity_check.bats
 * **[shellfactory](https://github.com/cchaudier/shellfactory)** - https://github.com/cchaudier/shellfactory
