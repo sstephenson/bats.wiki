@@ -4,7 +4,7 @@ This git repository is no longer maintained. The <a href="https://github.com/sst
 </sup>
 <br>
 <sup>
-While this repository is not going to be deleted, pull requests and issues may be not handled anymore.
+While this repository is not going to be deleted, pull requests and issues may not be handled anymore.
 </sup>
 
 ---
