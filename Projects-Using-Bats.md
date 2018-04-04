@@ -9,6 +9,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[backup-docker-to-ftp](https://github.com/edouard-lopez/backup-docker-to-ftp)** - https://github.com/edouard-lopez/backup-docker-to-ftp/blob/master/test_backup.bats
 * **[bash-preexec](https://github.com/rcaloras/bash-preexec)** - https://github.com/rcaloras/bash-preexec/tree/master/test
 * **[BSFL](https://github.com/SkypLabs/bsfl)** - https://github.com/SkypLabs/bsfl/tree/master/test
+* **[captive-login](https://github.com/authq/captive-login)** - https://github.com/authq/captive-login
 * **[cf4ocl](https://github.com/fakenmc/cf4ocl)** - https://github.com/fakenmc/cf4ocl/tree/master/tests/utils
 * **[chest](https://github.com/lukechilds/chest)** - https://github.com/lukechilds/chest/tree/master/tests
 * **[clitic](https://github.com/sthesing/clitic)** - https://github.com/sthesing/clitic/blob/master/tests
@@ -45,4 +46,4 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[spring-cloud-pipelines](https://github.com/spring-cloud/spring-cloud-pipelines/)** - https://github.com/spring-cloud/spring-cloud-pipelines/tree/master/common/src/test/bats
 * **[vagrant-cachier](https://github.com/fgrehm/vagrant-cachier)** - https://github.com/fgrehm/vagrant-cachier/blob/master/spec/acceptance/sanity_check.bats
 * **[shellfactory](https://github.com/cchaudier/shellfactory)** - https://github.com/cchaudier/shellfactory
-* **[captive-login](https://github.com/authq/captive-login)** - https://github.com/authq/captive-login
+* **[Tictac-Track](https://github.com/kstenschke/tictac-track)** - https://github.com/kstenschke/tictac-track
