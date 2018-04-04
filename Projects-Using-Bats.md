@@ -46,4 +46,4 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[spring-cloud-pipelines](https://github.com/spring-cloud/spring-cloud-pipelines/)** - https://github.com/spring-cloud/spring-cloud-pipelines/tree/master/common/src/test/bats
 * **[vagrant-cachier](https://github.com/fgrehm/vagrant-cachier)** - https://github.com/fgrehm/vagrant-cachier/blob/master/spec/acceptance/sanity_check.bats
 * **[shellfactory](https://github.com/cchaudier/shellfactory)** - https://github.com/cchaudier/shellfactory
-* **[Tictac-Track](https://github.com/kstenschke/tictac-track)** - https://github.com/kstenschke/tictac-track
+* **[Tictac-Track](https://github.com/kstenschke/tictac-track)** - https://github.com/kstenschke/tictac-track/tree/master/test/functional
