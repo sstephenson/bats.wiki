@@ -36,6 +36,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[lx_kitchen (LX container tests)](https://github.com/bixu/lx_kitchen)** - https://github.com/bixu/lx_kitchen/tree/master/test/integration/default/bats
 * **[msu](https://github.com/GochoMugo/msu)** - https://github.com/GochoMugo/msu/tree/master/test
 * **[node-build](https://github.com/oinutter/node-build)** - https://github.com/oinutter/nodenv/tree/master/test
+* **[openio](https://github.com/open-io/ansible-playbook-openio-deployment)** - https://github.com/open-io/ansible-playbook-openio-deployment/tree/docker-tests
 * **[openvpn-unroot](https://github.com/wknapik/openvpn-unroot)** - https://github.com/wknapik/openvpn-unroot/tree/master/test
 * **[nodenv](https://github.com/oinutter/nodenv)** - https://github.com/oinutter/nodenv/tree/master/test
 * **[rbenv](https://github.com/sstephenson/rbenv)** - https://github.com/sstephenson/rbenv/tree/master/test
