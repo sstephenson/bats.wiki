@@ -50,3 +50,4 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[Tictac-Track](https://github.com/kstenschke/tictac-track)** - https://github.com/kstenschke/tictac-track/tree/master/test/functional
 * **[JVM Wrapper](https://github.com/itbasis/jvm-wrapper)** - https://github.com/itbasis/jvm-wrapper/tree/master/src/test/bash/jvmw
 * **[Wechaty](https://github.com/Chatie/wechaty)** - https://github.com/Chatie/wechaty/blob/master/tests/docker.bats
+* **[ynetd](https://github.com/rwstauner/ynetd)** - https://github.com/rwstauner/ynetd/tree/master/test
