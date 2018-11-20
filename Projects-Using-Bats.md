@@ -51,3 +51,4 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[JVM Wrapper](https://github.com/itbasis/jvm-wrapper)** - https://github.com/itbasis/jvm-wrapper/tree/master/src/test/bash/jvmw
 * **[Wechaty](https://github.com/Chatie/wechaty)** - https://github.com/Chatie/wechaty/blob/master/tests/docker.bats
 * **[ynetd](https://github.com/rwstauner/ynetd)** - https://github.com/rwstauner/ynetd/tree/master/test
+* **[phpenv](https://github.com/sptndc/phpenv)** - https://github.com/sptndc/phpenv/tree/master/test
