@@ -8,6 +8,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[azk](https://github.com/azukiapp/azk)** - https://github.com/azukiapp/azk/tree/pure-bash/test/cli
 * **[backup-docker-to-ftp](https://github.com/edouard-lopez/backup-docker-to-ftp)** - https://github.com/edouard-lopez/backup-docker-to-ftp/blob/master/test_backup.bats
 * **[bash-preexec](https://github.com/rcaloras/bash-preexec)** - https://github.com/rcaloras/bash-preexec/tree/master/test
+* **[Bork](https://github.com/skylarmacdonald/bork)** - https://github.com/skylarmacdonald/bork/tree/main/test
 * **[BSFL](https://github.com/SkypLabs/bsfl)** - https://github.com/SkypLabs/bsfl/tree/master/test
 * **[captive-login](https://github.com/authq/captive-login)** - https://github.com/authq/captive-login
 * **[cf4ocl](https://github.com/fakenmc/cf4ocl)** - https://github.com/fakenmc/cf4ocl/tree/master/tests/utils
